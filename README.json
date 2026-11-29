@@ -98,7 +98,7 @@
             "open_issues": 18,
             "owner": "lihaoyun6",
             "repo": "Logoer",
-            "stars": 719,
+            "stars": 718,
             "topics": []
           },
           "first_seen": "2026-08-28T17:57:01.726Z"
@@ -777,7 +777,7 @@
                 "id": 1385064931,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-11-27T21:14:17Z",
+                "last_commit": "2026-11-28T19:58:17Z",
                 "open_issues": 4,
                 "owner": "ateymoori",
                 "repo": "oh-my-android",
@@ -1419,7 +1419,7 @@
                 "id": 36029706,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T16:51:20Z",
+                "last_commit": "2026-11-28T15:02:30Z",
                 "open_issues": 22,
                 "owner": "gitify-app",
                 "repo": "gitify",
@@ -1972,7 +1972,7 @@
                 "open_issues": 547,
                 "owner": "kyleneideck",
                 "repo": "BackgroundMusic",
-                "stars": 19409,
+                "stars": 19413,
                 "topics": [
                   "audio",
                   "audio-utility",
@@ -2185,7 +2185,7 @@
                 "open_issues": 309,
                 "owner": "ddddxxx",
                 "repo": "LyricsX",
-                "stars": 5261,
+                "stars": 5260,
                 "topics": [
                   "apple-music",
                   "audirvana",
@@ -2287,7 +2287,7 @@
                 "id": 1341037589,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-11-27T19:48:43Z",
+                "last_commit": "2026-11-29T10:47:08Z",
                 "open_issues": 4,
                 "owner": "shirkeharsh",
                 "repo": "mooziac",
@@ -3104,7 +3104,7 @@
                 "language": "Swift",
                 "license": "MIT",
                 "last_commit": "2026-10-11T17:42:31Z",
-                "open_issues": 22,
+                "open_issues": 23,
                 "owner": "SokoloffA",
                 "repo": "radiola",
                 "stars": 475,
@@ -3458,7 +3458,7 @@
             "open_issues": 18,
             "owner": "aiaf",
             "repo": "Stillcolor",
-            "stars": 1249,
+            "stars": 1261,
             "topics": [
               "apple",
               "display",
@@ -3666,7 +3666,7 @@
                 "open_issues": 3,
                 "owner": "relikd",
                 "repo": "baRSS",
-                "stars": 158,
+                "stars": 159,
                 "topics": [
                   "atom",
                   "feed",
@@ -4012,7 +4012,7 @@
                 "open_issues": 0,
                 "owner": "pakerwreah",
                 "repo": "Calendr",
-                "stars": 2465,
+                "stars": 2470,
                 "topics": [
                   "agenda",
                   "calendar",
@@ -4733,7 +4733,7 @@
                 "open_issues": 46,
                 "owner": "DamascenoRafael",
                 "repo": "reminders-menubar",
-                "stars": 4026,
+                "stars": 4027,
                 "topics": [
                   "apple-reminders",
                   "macos",
@@ -5457,7 +5457,7 @@
                 "open_issues": 48,
                 "owner": "ivoronin",
                 "repo": "TomatoBar",
-                "stars": 3609,
+                "stars": 3610,
                 "topics": [
                   "macos",
                   "menubar",
@@ -5916,7 +5916,7 @@
                 "open_issues": 33,
                 "owner": "thebarbican19",
                 "repo": "BatteryBoi",
-                "stars": 870,
+                "stars": 871,
                 "topics": [
                   "battery-monitor",
                   "macos",
@@ -6091,7 +6091,7 @@
                 "open_issues": 2,
                 "owner": "felixblome",
                 "repo": "easy-ethernet-icon",
-                "stars": 94,
+                "stars": 95,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:57:01.726Z"
@@ -6295,7 +6295,7 @@
                 "open_issues": 1,
                 "owner": "foamzou",
                 "repo": "ITraffic-monitor-for-mac",
-                "stars": 672,
+                "stars": 673,
                 "topics": [
                   "istat",
                   "macos",
@@ -7360,7 +7360,7 @@
             "open_issues": 6,
             "owner": "mbenoukaiss",
             "repo": "clapet",
-            "stars": 106,
+            "stars": 107,
             "topics": [
               "clamshell",
               "macos",
@@ -9348,7 +9348,7 @@
                     "open_issues": 4,
                     "owner": "amebalabs",
                     "repo": "TRex",
-                    "stars": 1962,
+                    "stars": 1963,
                     "topics": [
                       "macos",
                       "ocr",
@@ -9384,7 +9384,7 @@
                     "open_issues": 263,
                     "owner": "wulkano",
                     "repo": "Kap",
-                    "stars": 19442,
+                    "stars": 19443,
                     "topics": [
                       "aperture",
                       "app",
@@ -9694,7 +9694,7 @@
                 "open_issues": 97,
                 "owner": "ts1",
                 "repo": "BLEUnlock",
-                "stars": 4542,
+                "stars": 4544,
                 "topics": [
                   "ble",
                   "bluetooth-low-energy",
@@ -9934,7 +9934,7 @@
                 "open_issues": 9,
                 "owner": "danparsons",
                 "repo": "QuickHue",
-                "stars": 205,
+                "stars": 204,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:57:01.726Z"
@@ -10128,7 +10128,7 @@
                 "open_issues": 80,
                 "owner": "mikker",
                 "repo": "LeaderKey",
-                "stars": 2316,
+                "stars": 2315,
                 "topics": [
                   "macos",
                   "macos-app"
@@ -10316,7 +10316,7 @@
                 "open_issues": 102,
                 "owner": "Mortennn",
                 "repo": "Dozer",
-                "stars": 8719,
+                "stars": 8717,
                 "topics": [
                   "macos",
                   "minimalistic",
@@ -10368,7 +10368,7 @@
                 "open_issues": 1,
                 "owner": "holzcloud",
                 "repo": "holzBar",
-                "stars": 39,
+                "stars": 40,
                 "topics": [
                   "automation",
                   "bartender-alternative",
@@ -10410,7 +10410,7 @@
                 "open_issues": 453,
                 "owner": "jordanbaird",
                 "repo": "Ice",
-                "stars": 30121,
+                "stars": 30126,
                 "topics": [
                   "macos",
                   "macos-app",
@@ -10460,10 +10460,10 @@
                 "language": "C",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-21T11:59:48Z",
-                "open_issues": 89,
+                "open_issues": 91,
                 "owner": "FelixKratz",
                 "repo": "SketchyBar",
-                "stars": 12649,
+                "stars": 12655,
                 "topics": [
                   "bar",
                   "customization",
@@ -10500,11 +10500,11 @@
                 "id": 1265408951,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-11-28T00:54:33Z",
+                "last_commit": "2026-11-29T12:10:26Z",
                 "open_issues": 5,
                 "owner": "pedrovieira",
                 "repo": "Holeberry",
-                "stars": 109,
+                "stars": 110,
                 "topics": [
                   "ad-blocker",
                   "apple",
@@ -10670,7 +10670,7 @@
                     "open_issues": 13,
                     "owner": "swiftbar",
                     "repo": "SwiftBar",
-                    "stars": 4831,
+                    "stars": 4836,
                     "topics": [
                       "macos",
                       "productivity",
@@ -10735,7 +10735,7 @@
                 "open_issues": 11,
                 "owner": "sorkila",
                 "repo": "lockpaw",
-                "stars": 189,
+                "stars": 191,
                 "topics": [
                   "ai-agents",
                   "amphetamine-alternative",
@@ -11104,7 +11104,7 @@
                 "open_issues": 89,
                 "owner": "waydabber",
                 "repo": "BetterDisplay",
-                "stars": 34747,
+                "stars": 34759,
                 "topics": [
                   "4k",
                   "brightness",
@@ -11143,7 +11143,7 @@
                 "open_issues": 25,
                 "owner": "odlp",
                 "repo": "bluesnooze",
-                "stars": 2724,
+                "stars": 2725,
                 "topics": [
                   "bluetooth",
                   "macos",
@@ -11488,7 +11488,7 @@
                 "open_issues": 74,
                 "owner": "vincentneo",
                 "repo": "LosslessSwitcher",
-                "stars": 2039,
+                "stars": 2040,
                 "topics": [
                   "applemusic",
                   "audio",
@@ -11842,7 +11842,7 @@
                 "open_issues": 28,
                 "owner": "jacklandrin",
                 "repo": "OnlySwitch",
-                "stars": 6086,
+                "stars": 6087,
                 "topics": [
                   "ai",
                   "ai-agents",
@@ -12192,7 +12192,7 @@
                     "open_issues": 18,
                     "owner": "aiaf",
                     "repo": "Stillcolor",
-                    "stars": 1249,
+                    "stars": 1261,
                     "topics": [
                       "apple",
                       "display",
@@ -12248,7 +12248,7 @@
                     "open_issues": 57,
                     "owner": "johnste",
                     "repo": "finicky",
-                    "stars": 5318,
+                    "stars": 5320,
                     "topics": [
                       "browser",
                       "go",
@@ -12845,7 +12845,7 @@
                 "open_issues": 28,
                 "owner": "jacklandrin",
                 "repo": "OnlySwitch",
-                "stars": 6086,
+                "stars": 6087,
                 "topics": [
                   "ai",
                   "ai-agents",
@@ -13148,7 +13148,7 @@
                     "language": "Swift",
                     "license": "GPL-3.0",
                     "last_commit": "2026-11-18T12:58:34Z",
-                    "open_issues": 7,
+                    "open_issues": 8,
                     "owner": "ThijmenDam",
                     "repo": "BarTranslate",
                     "stars": 242,
@@ -13189,11 +13189,11 @@
                     "id": 566323731,
                     "language": "Swift",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-27T10:19:21Z",
-                    "open_issues": 212,
+                    "last_commit": "2026-11-29T06:40:26Z",
+                    "open_issues": 213,
                     "owner": "tisfeng",
                     "repo": "Easydict",
-                    "stars": 15459,
+                    "stars": 15469,
                     "topics": [
                       "app",
                       "baidu",
@@ -13676,7 +13676,7 @@
                 "language": "Swift",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-28T02:13:43Z",
-                "open_issues": 0,
+                "open_issues": 2,
                 "owner": "GeiserX",
                 "repo": "VPN-Bypass",
                 "stars": 140,
@@ -13944,10 +13944,10 @@
                 "language": "Swift",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-17T09:35:41Z",
-                "open_issues": 50,
+                "open_issues": 48,
                 "owner": "lwouis",
                 "repo": "alt-tab-macos",
-                "stars": 16582,
+                "stars": 16588,
                 "topics": [
                   "alt-tab",
                   "alttab",
@@ -13977,10 +13977,49 @@
                 "open_issues": 41,
                 "owner": "dmarcotte",
                 "repo": "easy-move-resize",
-                "stars": 1351,
+                "stars": 1352,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:57:01.726Z"
+            },
+            {
+              "node_type": "item",
+              "title": "LayoutKeeper",
+              "description": "Restores window positions and Spaces when an external monitor is reconnected tumingke0 Free, open source (GPL-3.0 License)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "记住并恢复外接屏窗口布局，支持跨桌面、自动加减桌面、DDC 调亮度音量 · Restore external-monitor window layouts across macOS Spaces, auto add/remove Spaces, DDC brightness & volume",
+                "homepage": null,
+                "id": 1414434535,
+                "language": "Swift",
+                "license": "GPL-3.0",
+                "last_commit": "2026-11-29T14:45:58Z",
+                "open_issues": 3,
+                "owner": "tumingke0",
+                "repo": "LayoutKeeper",
+                "stars": 38,
+                "topics": [
+                  "brightness",
+                  "ddc",
+                  "display",
+                  "external-monitor",
+                  "macos",
+                  "macos-app",
+                  "menu-bar",
+                  "menubar-app",
+                  "mission-control",
+                  "multi-monitor",
+                  "spaces",
+                  "sparkle",
+                  "swift",
+                  "swiftui",
+                  "window-layout",
+                  "window-management",
+                  "window-manager"
+                ]
+              },
+              "first_seen": "2026-11-29T14:49:48.308Z"
             },
             {
               "node_type": "item",
@@ -14348,7 +14387,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:49:48.314Z",
+    "last_updated": "2026-11-29T14:49:48.308Z",
     "original_repository_info": {
       "archived": false,
       "description": "Sorted list of 1800+ macOS menubar apps",
@@ -14356,8 +14395,8 @@
       "id": 737710679,
       "language": null,
       "license": null,
-      "last_commit": "2026-11-28T08:07:20Z",
-      "open_issues": 72,
+      "last_commit": "2026-11-29T12:10:51Z",
+      "open_issues": 73,
       "owner": "SKaplanOfficial",
       "repo": "Mac-Menubar-Megalist",
       "stars": 129,
@@ -14369,7 +14408,7 @@
         "menubar"
       ]
     },
-    "original_repository_sha": "57d766c92023ad16adc1ee202292a1ac1cc75d5f",
+    "original_repository_sha": "6e2e8a1209bf1b7974871c97684691b6cf72343d",
     "enhanced_repository": "enhansome/enhansome-Mac-Menubar-Megalist",
     "enhanced_repository_description": null,
     "title": "Awesome Mac Menubar Megalist with stars"
